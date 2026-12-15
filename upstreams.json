@@ -13,7 +13,7 @@
       "repository": "https://github.com/obra/superpowers.git",
       "path": "skills/diagnosing-superpowers",
       "license_path": "LICENSE",
-      "ref": "b739a8af570e10a95898f2bdf6cec97467fa6c12"
+      "ref": "522986dabe61efd8bee711a6ffe30df679cf6195"
     },
     {
       "name": "dispatching-parallel-agents",
